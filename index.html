@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frutería - Matias Ortiz Billordo</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header>
+        <nav>
+            <div class="header-left">
+                <h1>Frutería</h1>
+            </div>
+            <div class="header-center">
+                <span class="usuario"></span>
+                <input type="text" placeholder="Buscar..." class="search-bar">
+            </div>
+            <div class="header-right">
+                <span class="carrito-info">🛒 Carrito: <span id="contador-carrito">0</span> Productos</span>
+            </div>
+        </nav>
+    </header>
+    <!-- Contenedor principal -->
+    <main>
+        <section class="productos">
+            <div class="productos-header">
+                <h2>Nuestras frutas</h2>
+                <div class="botones-ordenamiento">
+                    <button id="ordenar-nombre" class="btn-ordenar">Ordenar por Nombre</button>
+                    <button id="ordenar-precio" class="btn-ordenar">Ordenar por Precio</button>
+                </div>
+            </div>
+            <div id="contenedor-productos">
+                <!-- Los productos se cargarán dinámicamente aquí -->
+            </div>
+        </section>
+
+        <!-- Sección del carrito -->
+        <section class="carrito-section">
+            <h3>Carrito</h3>
+            <div id="lista-carrito">
+                <!-- Los productos del carrito se mostrarán aquí -->
+            </div>
+            <div class="carrito-total">
+                <span>Total: $<span id="total-precio">0</span></span>
+            </div>
+            <button id="vaciar-carrito" class="btn-vaciar">Vaciar Carrito</button>
+        </section>
+    </main>
+
+
+    <script src="frutas.js"></script>
+</body>
+</html>
